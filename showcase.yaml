@@ -1344,9 +1344,9 @@
 
 - name: GOrca
   description: >-
-    A native terminal workspace for macOS and Windows. Run coding agents in
-    split panes, review Git diffs, and pick up a live session from another
-    computer or your phone.
+    A port of Orca with a 100% native MyGo desktop UI for macOS and Windows.
+    Run coding agents in split panes, review Git diffs, and pick up a live
+    session from another computer or your phone.
   url: https://github.com/dacsang97/gorca
   author: dacsang97
   mode: native
