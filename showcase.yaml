@@ -1380,3 +1380,14 @@
   author: dacsang97
   mode: native
   image: images/gorca.png
+
+- name: Sonar
+  description: >-
+    A cross-platform file manager for macOS, Windows and Linux that puts local
+    disks, SSH/SFTP servers, paired devices and S3-compatible object storage in
+    one native window. Includes federated search, rich previews, a Git project
+    mode and a cross-host staging space.
+  url: https://github.com/11ucas/Sonar
+  author: 11ucas
+  mode: native
+  image: images/sonar.jpg
